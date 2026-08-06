@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asphodelus</title>
+<meta name="description" content="Asphodelus — PhD student in Sanskrit &amp; Indology, Silpakorn University. Notes on OCR, digital philology, and Sanskrit/Buddhist/Pāli text tools.">
+<style>
+  :root {
+    --bg: #faf8f4;
+    --fg: #2a2622;
+    --muted: #6b6459;
+    --accent: #9a5b3c;
+    --line: #e4ddd0;
+    --card-bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --fg: #ece7de;
+      --muted: #a39b8c;
+      --accent: #d68a63;
+      --line: #34302a;
+      --card-bg: #1f1c18;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+  }
+  body {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 4rem;
+  }
+  header {
+    margin-bottom: 3rem;
+  }
+  .glyph {
+    font-size: 1.1rem;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    margin: 0 0 0.6rem;
+    font-style: normal;
+  }
+  h1 {
+    font-size: 2.1rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.01em;
+  }
+  .role {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin: 0;
+  }
+  .bio {
+    margin-top: 1.6rem;
+    font-size: 1.05rem;
+  }
+  .bio a { color: var(--accent); }
+  section {
+    margin-top: 3rem;
+  }
+  h2 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.6rem;
+    margin: 0 0 1.4rem;
+  }
+  .project {
+    display: block;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 0.9rem;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .project:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+  .project-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 0 0 0.3rem;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+  .project-tag {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .project-desc {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.85rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+  footer a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer a:hover { color: var(--accent); border-color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="glyph">अस्फोडेलस् · 阿斯佛得洛斯</p>
+      <h1>Asphodelus</h1>
+      <p class="role">PhD student, Silpakorn University — Sanskrit, Indology, Buddhist &amp; Taoist studies</p>
+      <p class="bio">
+        I work on Sanskrit poetics and Buddhist/Taoist philology, and build the digital
+        infrastructure that makes that work possible: OCR pipelines for scanned reference
+        works, MDX dictionary builds, and a small learning platform for Sanskrit, Pāli, and
+        Buddhist texts.
+      </p>
+    </header>
+
+    <section>
+      <h2>Projects</h2>
+
+      <a class="project" href="https://kosa.asphodelus.me" target="_blank" rel="noopener">
+        <p class="project-title">kosa <span class="project-tag">Live site</span></p>
+        <p class="project-desc">A Sanskrit / Buddhist / Pāli learning platform — dictionary lookup, an annotated text reader with word-by-word grammar, and AI-assisted tutoring tools.</p>
+      </a>
+
+      <a class="project" href="https://github.com/asphoa/dictionaries-mdx-pipeline" target="_blank" rel="noopener">
+        <p class="project-title">dictionaries-mdx-pipeline <span class="project-tag">GitHub</span></p>
+        <p class="project-desc">A build pipeline that turns 44 CDSL Sanskrit dictionaries into MDX format for use in dictionary apps.</p>
+      </a>
+
+      <a class="project" href="https://github.com/asphoa/ocr-pipeline-scripts" target="_blank" rel="noopener">
+        <p class="project-title">ocr-pipeline-scripts <span class="project-tag">GitHub</span></p>
+        <p class="project-desc">Layout-aware OCR for scanned reference works: MinerU layout analysis + Azure OCR, dual-source cross-collation, and provenance tracking back to source pages.</p>
+      </a>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Asphodelus</span>
+      <span><a href="https://github.com/asphoa" target="_blank" rel="noopener">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>
